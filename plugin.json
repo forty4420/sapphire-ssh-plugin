@@ -1,0 +1,12 @@
+{
+  "name": "ssh",
+  "version": "1.1.0",
+  "description": "SSH — remote command execution on configured servers (Hostinger VPS preconfigured)",
+  "author": "forty4420",
+  "icon": "🖥️",
+  "url": "https://github.com/forty4420/sapphire-ssh-plugin",
+  "priority": 50,
+  "capabilities": {
+    "tools": ["tools/ssh_tool.py"]
+  }
+}
